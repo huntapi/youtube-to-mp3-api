@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.huntapi.com"><img src="images/banner.png" alt="YouTube to MP3 API by HuntAPI" width="100%"></a>
+  <a href="https://www.huntapi.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=youtube-to-mp3-api"><img src="images/banner.png" alt="YouTube to MP3 API by HuntAPI" width="100%"></a>
 </p>
 
 # YouTube to MP3 API
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/HuntAPI-Get%20an%20API%20key-111827)](https://app.huntapi.com/register) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://docs.huntapi.com) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/HuntAPI-Get%20an%20API%20key-111827)](https://app.huntapi.com/register?utm_source=github&utm_medium=referral&utm_campaign=youtube-to-mp3-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://docs.huntapi.com?utm_source=github&utm_medium=referral&utm_campaign=youtube-to-mp3-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Convert YouTube videos to audio files with **HuntAPI**: submit a YouTube URL, poll the job, get a link to the MP3 (or M4A/WAV).
 
@@ -30,7 +30,7 @@ Use it for transcription, podcasts and audio analysis workflows.
 
 ## How it works
 
-1. **Create a HuntAPI account** and copy your API key from the [dashboard](https://app.huntapi.com/register).
+1. **Create a HuntAPI account** and copy your API key from the [dashboard](https://app.huntapi.com/register?utm_source=github&utm_medium=referral&utm_campaign=youtube-to-mp3-api).
 2. **Call `https://api.huntapi.com`** with the header `x-api-key: YOUR_API_KEY`.
 3. **Use the result** in your app — no infrastructure to run.
 
@@ -174,11 +174,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-Create an account on [HuntAPI](https://app.huntapi.com/register), copy your API key and send it in the `x-api-key` header of every request to `https://api.huntapi.com`.
+Create an account on [HuntAPI](https://app.huntapi.com/register?utm_source=github&utm_medium=referral&utm_campaign=youtube-to-mp3-api), copy your API key and send it in the `x-api-key` header of every request to `https://api.huntapi.com`.
 
 ### How much does a request cost?
 
-Credits per call: `/v1/audio/download` **1**. See [HuntAPI pricing](https://www.huntapi.com/pricing).
+Credits per call: `/v1/audio/download` **1**. See [HuntAPI pricing](https://www.huntapi.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=youtube-to-mp3-api).
 
 ### Why is the response a job id?
 
@@ -223,18 +223,18 @@ Use HuntAPI from your own language with a typed client:
 ## Support
 
 - 💬 Join the [Discord](https://discord.gg/CFj3ph8aHU) to ask questions and share what you build.
-- 📚 Read the [API reference](https://docs.huntapi.com).
-- 🔑 [Get your API key](https://app.huntapi.com/register).
+- 📚 Read the [API reference](https://docs.huntapi.com?utm_source=github&utm_medium=referral&utm_campaign=youtube-to-mp3-api).
+- 🔑 [Get your API key](https://app.huntapi.com/register?utm_source=github&utm_medium=referral&utm_campaign=youtube-to-mp3-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.huntapi.com">
+  <a href="https://www.huntapi.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=youtube-to-mp3-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="HuntAPI" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.huntapi.com">HuntAPI</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://www.huntapi.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=youtube-to-mp3-api">HuntAPI</a>. Examples are released under the MIT license.</sub>
 </p>
